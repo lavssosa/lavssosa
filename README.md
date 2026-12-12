@@ -10,9 +10,9 @@ I build small web demos that are easy to open, use, and test. My portfolio focus
 
 | Project | Try it | What to look at |
 | :--- | :--- | :--- |
-| **Orbit Atlas** | [Source](https://github.com/lavssosa/orbit-atlas) | An interactive pulsar visualization for exploring how rotation and viewing angle affect a simulated signal. |
-| **Signal Desk** | [Source](https://github.com/lavssosa/signal-desk) | A lead inbox with filtering, status changes, persistence, and CSV export for demo data. |
-| **Cornerbook** | [Source](https://github.com/lavssosa/cornerbook) | A responsive studio schedule and booking demo with local booking and cancellation. |
+| **Orbit Atlas** | [Live demo](https://lavssosa.github.io/orbit-atlas/) · [Source](https://github.com/lavssosa/orbit-atlas) | An interactive pulsar visualization for exploring how rotation and viewing angle affect a simulated signal. |
+| **Signal Desk** | [Live demo](https://lavssosa.github.io/signal-desk/) · [Source](https://github.com/lavssosa/signal-desk) | A lead inbox with filtering, status changes, persistence, and CSV export for demo data. |
+| **Cornerbook** | [Live demo](https://lavssosa.github.io/cornerbook/) · [Source](https://github.com/lavssosa/cornerbook) | A responsive studio schedule and booking demo with local booking and cancellation. |
 
 ## How I test
 
